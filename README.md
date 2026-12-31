@@ -71,25 +71,6 @@ Open `app.py` and replace the placeholder:
 headers = {"Authorization": "Bearer hf_YOUR_TOKEN_HERE"}
 ```
 
-> ⚠️ **Security tip:** Never commit your token to version control. Use a `.env` file instead:
->
-> ```bash
-> pip install python-dotenv
-> ```
->
-> ```python
-> import os
-> from dotenv import load_dotenv
-> load_dotenv()
-> headers = {"Authorization": f"Bearer {os.getenv('HF_TOKEN')}"}
-> ```
->
-> Then create a `.env` file:
-> ```
-> HF_TOKEN=hf_your_token_here
-> ```
-> And add `.env` to your `.gitignore`.
-
 ### 4. Run the app
 
 ```bash
